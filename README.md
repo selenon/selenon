@@ -1,4 +1,4 @@
-<h1 align="center" dir="auto">👋 Hi, I’m Konpeki </h1>
+<h1 align="center" dir="auto">👋 Hi, I’m Atelon </h1>
 
 <p align="center">
   <h3 align="center">AI/ML Expert | Deep Learning Architect | Cross-Platform Trailblazer</h3>
